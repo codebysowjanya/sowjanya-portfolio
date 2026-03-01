@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+html {
+    font-size: 14px;
+}
+body {
+    background: #f5f6fa;
+    color: #1e293b;
+    line-height: 1.6;
+}
+.section {
+    padding: 60px 8%;
+}
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+p {
+    font-size: 14px;
+    color: #64748b;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 18px 8%;
+    background: white;
+}
+.nav-left {
+    flex: 1;
+}
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    justify-content: center;
+    flex: 2;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #1e293b;
+    font-size: 14px;
+}
+.nav-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+}
+.resume-btn {
+    background: linear-gradient(135deg, #5f5fff, #7c4dff);
+    color: white;
+    padding: 8px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+.resume-btn:hover {
+    transform: scale(1.05);
+}
+.nav-icon {
+    font-size: 22px;
+    color: #1e293b;
+    transition: 0.3s ease;
+}
+.nav-icon:hover {
+    color: #5f5fff;
+    transform: scale(1.2);
+}
+.nav-icon {
+    font-size: 22px;
+    color: #1e293b;
+    transition: 0.3s ease;
+}
+.nav-icon:hover {
+    color: #5f5fff;
+    transform: scale(1.2);
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 8%;
+}
+.hero-text p {
+    margin-top: 15px;
+}
+.hero img {
+    width: 280px;
+    border-radius: 16px;
+}
+.card {
+    background: #e9edf3;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+.github-btn {
+    display: inline-block;
+    margin-top: 12px;
+    background: #0f172a;
+    color: white;
+    padding: 7px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+.github-btn:hover {
+    background: #5f5fff;
+    transform: scale(1.05);
+}
+.cert-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.cert-card {
+    background: #e9edf3;
+    padding: 15px;
+    border-radius: 14px;
+    text-align: center;
+    width: 240px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.cert-card:hover {
+    transform: translateY(-5px);
+}
+.cert-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.skills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.skills span {
+    background: #dbe2f1;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+.highlight {
+    background: #f5e8b7;
+}
+#story p {
+    max-width: 650px;
+}
+.contact-section {
+    padding: 60px 8%;
+}
+.contact-wrapper {
+    display: flex;
+    justify-content: center;   
+    gap: 80px;                 
+}
+.contact-info p {
+    margin-bottom: 15px;
+}
+.contact-form {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 13px;
+    outline: none;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #5f5fff;
+}
+.contact-form button {
+    background: linear-gradient(135deg, #5f5fff, #7c4dff);
+    color: white;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.contact-form button:hover {
+    transform: scale(1.05);
+    
+}
+.success-message {
+    display: none;
+    margin-top: 10px;
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 500;
+}
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+    .contact-wrapper {
+        flex-direction: column;
+    }
+    .contact-form {
+        width: 100%;
+    }
+    .cert-container {
+        justify-content: center;
+    }
+}
